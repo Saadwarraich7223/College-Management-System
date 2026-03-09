@@ -90,7 +90,7 @@ CMS/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/CMS.git
+git clone https://github.com/Saadwarraich7223/College-Management-System.git
 cd CMS
 ```
 
