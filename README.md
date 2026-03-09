@@ -48,8 +48,6 @@ A robust and feature-rich **College Management System** built with the **MERN St
 
 ---
 
-## Preview
-
 ## 📸 System Preview
 
 <p align="center">
